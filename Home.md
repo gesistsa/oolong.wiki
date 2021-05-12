@@ -12,8 +12,8 @@ oolong object standard (proposed for v 0.4)
 
 # New fields for v 0.4
 
-## `userid` - character denoting current coder (implemented in v 0.3.17)
-## `meta` - a list of quanteda style meta (implemented in v 0.3.17)
-## `hash_input_model` - SHA1 hash of input_model
-## `hash_input_corpus` - SHA1 hash of input_corpus
+* `userid` - character denoting current coder (implemented in v 0.3.17)
+* `meta` - a list of quanteda style meta (implemented in v 0.3.17)
+* `hash_input_model` - SHA1 hash of input_model
+* `hash_input_corpus` - SHA1 hash of input_corpus
 
