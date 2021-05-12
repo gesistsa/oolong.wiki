@@ -17,6 +17,6 @@ oolong object standard (proposed for v 0.4)
 
 ## Private
 * `meta` - a list of quanteda style meta (implemented in v 0.3.17)
-* `hash_input_model` - SHA1 hash of input_model
-* `hash_input_corpus` - SHA1 hash of input_corpus
+* `hash_input_model` - SHA1 hash of input_model, NULL if not supplied
+* `hash_input_corpus` - SHA1 hash of input_corpus, NULL if not supplied
 
